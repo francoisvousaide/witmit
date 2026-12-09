@@ -4,14 +4,11 @@ Repo de code du widget witmit (widget d'annotation visuelle, produit à part ent
 
 ## À lire avant de commencer toute session
 
-Les docs produit (vision, décisions, bilans) vivent dans le second cerveau (Z-Brain), pas dans ce repo :
-`~/Documents/Claude/Z-Brain/03-AgenceIA/mes_outils/Outil_WitMit/`
+Le suivi du produit vit dans le vault Z-Brain, Dossier *14-witmit* (`~/Documents/Claude/Z-Brain/14-witmit/`), pas dans ce repo :
+1. `STATUT.md` — où en est witmit, prochaine action, blocages. Seule source valable sur l'état du projet.
+2. `decisions-log.md` — les décisions prises, y compris celles des bilans de septembre.
 
-Lire dans cet ordre :
-1. `BILAN-V1-2026-09-21.md` — état actuel : ce qui existe, ce qui manque
-2. `CADRAGE-2026-09-18.md` — décisions produit (roadmap V1 → V4, sécurité, pipeline)
-3. `BRIEF_WitMit.md` — vision d'origine
-4. `PROMPT_Cadrage_WitMit.md` — prompt de la session de cadrage initiale (historique)
+Les anciens documents (bilans, cadrage, brief, prompts de septembre) restent dans `~/Documents/Claude/Z-Brain/03-AgenceIA/mes_outils/Outil_WitMit/`, pour l'historique seulement.
 
 **Ce fichier ne contient que des règles stables, jamais l'avancement** — comme pour les autres projets de François (voir le même principe dans `TellUs-app/CLAUDE.md`).
 
@@ -31,7 +28,13 @@ witmit est un produit à part entière, avec sa propre infrastructure, indépend
 - `README.md` — mode d'emploi du widget (installation, attributs `data-*`, gestes, cycle de vie)
 - `archive/` — les fichiers sources d'origine (référence historique, plus utilisés directement)
 
-## Portabilité
-Ce projet suit la charte de portabilité :
-~/Documents/Claude/Z-Brain/04-SaaS-Strategie/CHARTE-PORTABILITE.md
-Contrôle « Niveau 1 » (§5) obligatoire en fin de session. Inventaire du projet : DEMENAGEMENT.md.
+## Z-Brain : Dossier et charte de portabilité
+
+Les règles de ce projet vivent dans le vault Z-Brain (`~/Documents/Claude/Z-Brain/`), Dossier *14-witmit* ; ces fichiers sont importés à l'ouverture de chaque session sur le Mac :
+
+@~/Documents/Claude/Z-Brain/14-witmit/INSTRUCTIONS.md
+@~/Documents/Claude/Z-Brain/04-SaaS-Strategie/CHARTE-PORTABILITE.md
+
+- En fin de session, tu fais le contrôle « Niveau 1 » de la charte (§5) ; inventaire du projet : `DEMENAGEMENT.md`.
+- Pour une course autonome (session lancée puis laissée avancer, sur le Mac ou dans le cloud), tu lis d'abord la skill « course autonome » du plugin zbrain.
+- Dans une session cloud, ces imports ne se chargent pas (le vault n'y est pas) : tu le dis en une ligne et tu t'en tiens au ticket et à ce fichier.
